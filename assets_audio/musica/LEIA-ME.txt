@@ -1,0 +1,3 @@
+Cole aqui suas musicas (.mp3, .ogg ou .wav).
+O jogo detecta automaticamente ao abrir e toca em sequencia.
+Atalhos: [M] ligar/desligar musica | [N] proxima musica | [ [ ] e [ ] ] volume.

@@ -1,0 +1,25 @@
+# Build / artefatos locais
+bin/
+obj/
+dist/
+publish/
+*.zip
+diagnostico_build.txt
+arquivos_lan.txt
+
+# Ambiente Python local
+.venv_audio/
+__pycache__/
+*.pyc
+
+# Arquivos Blender (pesados e nao usados em runtime)
+assets_3d/*.blend
+assets_3d/*.blend1
+assets_3d/**/*.blend
+assets_3d/**/*.blend1
+
+# Editor / OS
+.vs/
+.vscode/
+Thumbs.db
+Desktop.ini

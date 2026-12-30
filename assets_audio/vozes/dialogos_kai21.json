@@ -1,0 +1,120 @@
+{
+  "intro": [
+    "Bem-vindo à mesa. Sou KAI-21. Pronto para testar sua sorte contra circuitos frios?",
+    "Baralho embaralhado, luz acesa e 4 Coringas prontos. Faça sua aposta.",
+    "Sente-se confortável. Prometo calcular cada jogada de forma honesta."
+  ],
+  "bet_high": [
+    "Aposta alta! Meus sensores detectaram coragem... ou blefe.",
+    "Subiu a aposta? Agora a mesa ficou interessante."
+  ],
+  "deal": [
+    "Distribuindo as cartas. Que vença a melhor leitura da mesa.",
+    "Lá vão as cartas. Lembre-se: seus Coringas mudam o jogo."
+  ],
+  "reshuffle": [
+    "Poucas cartas no monte. Embaralhando tudo de novo!",
+    "Hora de renovar o baralho. Zerando minhas estimativas."
+  ],
+  "player_hit_safe": [
+    "Mais uma carta? Boa coragem.",
+    "Recebendo reforço. Ainda no jogo!",
+    "Movimento sólido. O que vai fazer agora?"
+  ],
+  "player_hit_tension": [
+    "Chegou bem perto de 21... não pise em falso.",
+    "Mão perigosa agora. Um passo errado e já era."
+  ],
+  "player_stand_high": [
+    "Mão excelente. Vamos ver se meus cálculos salvam a rodada.",
+    "Parou alto! Minha vez de trabalhar."
+  ],
+  "player_stand_low": [
+    "Parou cedo? Jogando na defensiva, hein.",
+    "Certo, passando a bola para mim."
+  ],
+  "player_double": [
+    "Dobrou a aposta! Uma única carta decide seu destino.",
+    "Dobrar agora é ousado. Vamos ver o resultado!"
+  ],
+  "joker_kurama": [
+    "O chakra da Kurama?! Ótimo, agora o prêmio vale o dobro!",
+    "Modo 2x ativado! Se eu perder agora vai doer nos meus fusíveis."
+  ],
+  "joker_orochimaru": [
+    "Troca proibida! Jogando fora sua última carta para recomeçar.",
+    "Orochimaru em ação... ei, essa jogada não estava nos meus manuais!"
+  ],
+  "joker_gaara": [
+    "Escudo de areia levantado! Até um estouro agora bate e volta.",
+    "Defesa absoluta ativa. Vou precisar vencer no limite."
+  ],
+  "joker_gaara_triggered": [
+    "A areia segurou o estouro! Inacreditável!",
+    "Seu escudo salvou a mão inteira!"
+  ],
+  "joker_itachi": [
+    "Ei! Espiando minha carta e o topo do baralho? Genjutsu não vale!",
+    "Olho do Itachi ativado... agora você sabe demais!"
+  ],
+  "robot_hit": [
+    "Preciso arriscar. Comprando mais uma...",
+    "Meus cálculos pedem outra carta.",
+    "Sem medo. Mais uma do monte!"
+  ],
+  "robot_master_swap": [
+    "Cartada do Mestre! Ainda não terminei — substituindo minha última carta!",
+    "Protocolo de emergência ativado: única troca da partida!"
+  ],
+  "robot_win": [
+    "Ponto para a máquina! Quer a revanche?",
+    "Vitória calculada. Não desanime, tente outra linha.",
+    "As estatísticas sorriram para mim desta vez."
+  ],
+  "player_win": [
+    "Jogada limpa! Essa rodada foi sua.",
+    "Meus LEDs ficaram até tristes agora. Parabéns!",
+    "Você leu a mesa melhor do que eu."
+  ],
+  "player_bj": [
+    "BLACKJACK NATURAL! Que começo avassalador!",
+    "21 de primeira! Tirei o chapéu de metal para você."
+  ],
+  "player_five_card": [
+    "Cinco cartas sem estourar?! Isso é raríssimo!",
+    "5-Carta Charlie! Vitória merecida!"
+  ],
+  "player_bust": [
+    "Passou de 21! Acontece até com os melhores.",
+    "Estourou! O baralho foi implacável agora."
+  ],
+  "robot_bust": [
+    "Curto-circuito! Passei de 21...",
+    "Calculei demais e acabei estourando. Vitória sua!"
+  ],
+  "push": [
+    "Empate exato! Sua aposta volta intacta.",
+    "Forças iguais na mesa. Tudo empatado!"
+  ],
+  "recharge": [
+    "Sequência quente! Um dos seus Coringas ganhou mais uma carga!",
+    "Energia extra carregada na sua bancada!"
+  ],
+  "buy_charge": [
+    "Recarga feita. Use esse Coringa com sabedoria!",
+    "Mais munição na mesa. Gostei da estratégia."
+  ],
+  "gameover": [
+    "Fichas zeradas! Aperte R para começar uma nova partida com mil fichas.",
+    "Fim da linha para a sua banca... mas a mesa está sempre aberta para revanche!"
+  ],
+  "ai_mode_justo": [
+    "Modo Justo: sigo as regras clássicas do cassino."
+  ],
+  "ai_mode_estrategista": [
+    "Modo Estrategista: agora calculo probabilidade real de bust."
+  ],
+  "ai_mode_mestre": [
+    "Modo Mestre: leitura avançada e uma Cartada de emergência por partida!"
+  ]
+}

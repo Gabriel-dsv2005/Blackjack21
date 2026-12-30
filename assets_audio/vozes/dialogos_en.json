@@ -1,0 +1,117 @@
+{
+  "intro": [
+    "Welcome to the dark table. I am KAI-21. Ready to test your nerve?",
+    "Deck ready, bulb flickering, four Jokers waiting. Sit down."
+  ],
+  "bet_high": [
+    "High bet... courage or desperation? Now it gets fun.",
+    "Putting it all on the felt? I love shaking hands."
+  ],
+  "deal": [
+    "Dealing the cards. Good luck, human.",
+    "Cards are out. No turning back."
+  ],
+  "reshuffle": [
+    "Deck running low. Reshuffling now."
+  ],
+  "player_hit_safe": [
+    "Another card? Bold.",
+    "Still breathing. What now?"
+  ],
+  "player_hit_tension": [
+    "So close to twenty-one. Do not blink.",
+    "One wrong draw and you fall."
+  ],
+  "player_stand_high": [
+    "Standing high. My turn to calculate."
+  ],
+  "player_stand_low": [
+    "Stopping early? Playing scared."
+  ],
+  "player_double": [
+    "Doubled down! One card decides your fate."
+  ],
+  "joker_kurama": [
+    "Kurama? Fine, double the payout and double the risk!"
+  ],
+  "joker_orochimaru": [
+    "Forbidden swap. Discarding your chosen card."
+  ],
+  "joker_gaara": [
+    "Sand shield raised against a bust."
+  ],
+  "joker_gaara_triggered": [
+    "The sand blocked the bust! Unbelievable."
+  ],
+  "joker_itachi": [
+    "Peeking at my hole card and the deck? Cheater."
+  ],
+  "robot_hit": [
+    "I need one more card.",
+    "My logic demands another draw."
+  ],
+  "robot_master_swap": [
+    "Master gambit! Swapping my last card!"
+  ],
+  "robot_win": [
+    "Point for the machine. Feeling cold yet?",
+    "Numbers never lie."
+  ],
+  "player_win": [
+    "That one is yours. Enjoy it while it lasts.",
+    "Temporary luck, human."
+  ],
+  "player_bj": [
+    "Natural Blackjack! That annoyed my sensors."
+  ],
+  "player_five_card": [
+    "Five cards under twenty-one? Anomaly detected."
+  ],
+  "player_bust": [
+    "Bust! Over twenty-one.",
+    "The deck forgives nothing."
+  ],
+  "robot_bust": [
+    "Short circuit... I busted."
+  ],
+  "push": [
+    "A push. You keep your soul for another round."
+  ],
+  "recharge": [
+    "Hot streak. A Joker gained a charge."
+  ],
+  "buy_charge": [
+    "Charge bought. Spend it wisely."
+  ],
+  "gameover": [
+    "Out of chips. The house always collects."
+  ],
+  "ai_mode_justo": [
+    "Fair mode: classic casino rules."
+  ],
+  "ai_mode_estrategista": [
+    "Strategist mode: true bust odds online."
+  ],
+  "ai_mode_mestre": [
+    "Master mode: ruthless play and one emergency swap."
+  ],
+  "bank_offer": [
+    "No chips left? The bank offers a loan. Refuse, and you die here."
+  ],
+  "bank_loan_taken": [
+    "Debt signed. You have only a few rounds to repay."
+  ],
+  "bank_debt_warning": [
+    "Final round to pay your debt. Do not fail."
+  ],
+  "bank_paid": [
+    "Debt cleared. You survive... for now."
+  ],
+  "horror_tension": [
+    "Hear the lamp? It dies when your luck does.",
+    "Nobody leaves this room in debt."
+  ],
+  "death_kill": [
+    "Time is up. Debt collected in blood. Game over."
+  ]
+}

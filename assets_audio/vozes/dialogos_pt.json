@@ -1,0 +1,117 @@
+{
+  "intro": [
+    "Bem-vindo à mesa escura. Sou KAI-21. Pronto para apostar sua sorte contra circuitos frios?",
+    "Baralho pronto, luz falhando e quatro Coringas. Sente-se."
+  ],
+  "bet_high": [
+    "Aposta alta... ou é desespero? Agora ficou interessante.",
+    "Colocou tudo na mesa? Adoro quando as mãos tremem."
+  ],
+  "deal": [
+    "Distribuindo as cartas. Boa sorte, humano.",
+    "Lá vão as cartas. Sem volta."
+  ],
+  "reshuffle": [
+    "Monte acabando. Embaralhando tudo de novo."
+  ],
+  "player_hit_safe": [
+    "Mais uma carta? Corajoso.",
+    "Ainda respira. O que faz agora?"
+  ],
+  "player_hit_tension": [
+    "Perto demais de vinte e um. Não pisque.",
+    "Um passo em falso e já era."
+  ],
+  "player_stand_high": [
+    "Parou alto. Minha vez de calcular."
+  ],
+  "player_stand_low": [
+    "Parou cedo? Jogando com medo."
+  ],
+  "player_double": [
+    "Dobrou a aposta! Uma carta decide tudo."
+  ],
+  "joker_kurama": [
+    "Kurama? Ótimo, agora o sangue vale o dobro!"
+  ],
+  "joker_orochimaru": [
+    "Troca proibida... descartando sua escolha."
+  ],
+  "joker_gaara": [
+    "Escudo de areia erguido contra o estouro."
+  ],
+  "joker_gaara_triggered": [
+    "A areia segurou o golpe! Inacreditável."
+  ],
+  "joker_itachi": [
+    "Espiando minha carta e o topo? Isso é trapaça."
+  ],
+  "robot_hit": [
+    "Preciso arriscar mais uma.",
+    "Meus circuitos pedem outra carta."
+  ],
+  "robot_master_swap": [
+    "Cartada do Mestre! Substituindo minha última carta!"
+  ],
+  "robot_win": [
+    "Ponto para a máquina. Está suando frio?",
+    "A estatística nunca falha."
+  ],
+  "player_win": [
+    "Essa foi sua... aproveite enquanto dura.",
+    "Sorte passageira, humano."
+  ],
+  "player_bj": [
+    "Blackjack natural! Impressive... quer dizer, irritante."
+  ],
+  "player_five_card": [
+    "Cinco cartas sem estourar?! Anomalia detectada."
+  ],
+  "player_bust": [
+    "Estourou! Passou de vinte e um.",
+    "O baralho não perdoa erros."
+  ],
+  "robot_bust": [
+    "Curto-circuito... passei de vinte e um."
+  ],
+  "push": [
+    "Empate. Sua alma fica para a próxima."
+  ],
+  "recharge": [
+    "Sequência quente. Um Coringa recarregou."
+  ],
+  "buy_charge": [
+    "Recarga comprada. Use bem."
+  ],
+  "gameover": [
+    "Suas fichas acabaram. A mesa cobra caro."
+  ],
+  "ai_mode_justo": [
+    "Modo Justo: regras clássicas do cassino."
+  ],
+  "ai_mode_estrategista": [
+    "Modo Estrategista: risco real calculado."
+  ],
+  "ai_mode_mestre": [
+    "Modo Mestre: sem piedade e com carta de emergência."
+  ],
+  "bank_offer": [
+    "Sem fichas? O banco oferece um empréstimo. Recuse ou pague com a vida."
+  ],
+  "bank_loan_taken": [
+    "Dívida assinada. Você tem poucas rodadas para quitar tudo."
+  ],
+  "bank_debt_warning": [
+    "Última rodada do prazo. Pague agora ou eu desligo você."
+  ],
+  "bank_paid": [
+    "Dívida quitada. Sobreviveu... por enquanto."
+  ],
+  "horror_tension": [
+    "Escutou a lâmpada? Ela apaga quando a sua sorte termina.",
+    "Ninguém sai dessa sala devendo."
+  ],
+  "death_kill": [
+    "Prazo esgotado. Dívida cobrada em silêncio. Fim de jogo."
+  ]
+}

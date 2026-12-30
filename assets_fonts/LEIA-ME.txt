@@ -1,0 +1,5 @@
+Opcional: cole arquivos .ttf aqui para trocar a fonte do jogo:
+  ui.ttf       -> textos normais e dialogos
+  ui_bold.ttf  -> botoes e placares
+  display.ttf  -> titulos e contador de fichas
+Se nao houver arquivos aqui, o jogo usa Bahnschrift / Segoe UI / Arial do Windows.

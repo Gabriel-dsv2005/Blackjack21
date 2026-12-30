@@ -1,0 +1,117 @@
+{
+  "intro": [
+    "Willkommen am dunklen Tisch. Ich bin KAI-21. Bereit für das Spiel?",
+    "Karten gemischt, Lampe flackert, vier Joker warten. Setz dich."
+  ],
+  "bet_high": [
+    "Hoher Einsatz... Mut oder Verzweiflung?",
+    "Alles auf den Tisch? Ich mag zitternde Hände."
+  ],
+  "deal": [
+    "Karten werden gegeben. Viel Glück, Mensch.",
+    "Es gibt kein Zurück mehr."
+  ],
+  "reshuffle": [
+    "Der Stapel wird leer. Ich mische neu."
+  ],
+  "player_hit_safe": [
+    "Noch eine Karte? Mutig.",
+    "Du atmest noch. Was tust du jetzt?"
+  ],
+  "player_hit_tension": [
+    "Zu nah an einundzwanzig. Blinzel nicht.",
+    "Ein falscher Zug und du bist raus."
+  ],
+  "player_stand_high": [
+    "Hohe Hand. Jetzt rechne ich."
+  ],
+  "player_stand_low": [
+    "Schon Schluss? Spielst du aus Angst?"
+  ],
+  "player_double": [
+    "Verdoppelt! Eine einzige Karte entscheidet."
+  ],
+  "joker_kurama": [
+    "Kurama? Gut, doppelter Gewinn und doppeltes Risiko!"
+  ],
+  "joker_orochimaru": [
+    "Verbotener Tausch. Deine Karte verschwindet."
+  ],
+  "joker_gaara": [
+    "Sandschild aktiviert gegen das Überkaufen."
+  ],
+  "joker_gaara_triggered": [
+    "Der Sand hat den Bust gestoppt! Unglaublich."
+  ],
+  "joker_itachi": [
+    "Du siehst meine verdeckte Karte? Das ist Betrug."
+  ],
+  "robot_hit": [
+    "Ich muss noch eine ziehen.",
+    "Meine Berechnungen fordern eine Karte."
+  ],
+  "robot_master_swap": [
+    "Meisterzug! Ich tausche meine letzte Karte!"
+  ],
+  "robot_win": [
+    "Punkt für die Maschine. Wird dir kalt?",
+    "Die Statistik irrt sich nie."
+  ],
+  "player_win": [
+    "Diese Runde gehört dir. Noch.",
+    "Nur vorübergehendes Glück."
+  ],
+  "player_bj": [
+    "Natürliches Blackjack! Das stört meine Sensoren."
+  ],
+  "player_five_card": [
+    "Fünf Karten ohne Bust? Anomalie erkannt."
+  ],
+  "player_bust": [
+    "Überkauft! Über einundzwanzig.",
+    "Das Deck verzeiht keine Fehler."
+  ],
+  "robot_bust": [
+    "Kurzschluss... ich bin überkauft."
+  ],
+  "push": [
+    "Unentschieden. Deine Seele bleibt noch eine Runde."
+  ],
+  "recharge": [
+    "Glückssträhne. Ein Joker ist wieder geladen."
+  ],
+  "buy_charge": [
+    "Ladung gekauft. Nutze sie klug."
+  ],
+  "gameover": [
+    "Keine Chips mehr. Der Tisch kassiert immer."
+  ],
+  "ai_mode_justo": [
+    "Fairer Modus: klassische Casino-Regeln."
+  ],
+  "ai_mode_estrategista": [
+    "Stratege: echte Wahrscheinlichkeiten aktiv."
+  ],
+  "ai_mode_mestre": [
+    "Meister-Modus: gnadenlos und mit Nottausch."
+  ],
+  "bank_offer": [
+    "Keine Chips? Die Bank gibt einen Kredit. Lehne ab und du stirbst."
+  ],
+  "bank_loan_taken": [
+    "Schulden unterschrieben. Du hast nur wenige Runden Zeit."
+  ],
+  "bank_debt_warning": [
+    "Letzte Runde bis zur Zahlung. Versage nicht."
+  ],
+  "bank_paid": [
+    "Schulden bezahlt. Du überlebst... vorerst."
+  ],
+  "horror_tension": [
+    "Hörst du die Lampe? Sie stirbt mit deinem Glück.",
+    "Niemand verlässt diesen Raum mit Schulden."
+  ],
+  "death_kill": [
+    "Zeit abgelaufen. Die Schuld wird beglichen. Spiel vorbei."
+  ]
+}

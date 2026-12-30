@@ -1,0 +1,105 @@
+{
+  "sistema_coordenadas": "Raylib / glTF Y-up (metros)",
+  "mesa": {
+    "feltro_y": 0.76,
+    "borda_topo_y": 0.785,
+    "largura_feltro": 1.64,
+    "profundidade_feltro": 0.94
+  },
+  "carta": {
+    "largura": 0.14,
+    "altura": 0.196,
+    "espessura": 0.002,
+    "raio_canto": 0.0085,
+    "espacamento_mao": 0.158
+  },
+  "ancoras": {
+    "baralho_base_raylib": [
+      -0.48,
+      0.76,
+      -0.02
+    ],
+    "baralho_altura_max": 0.084,
+    "descarte_raylib": [
+      -0.68,
+      0.76,
+      -0.02
+    ],
+    "mao_jogador_centro_raylib": [
+      -0.06,
+      0.7612,
+      0.26
+    ],
+    "mao_robo_centro_raylib": [
+      0.0,
+      0.7612,
+      -0.26
+    ],
+    "coringas": [
+      {
+        "id": "coringa_01_kurama",
+        "posicao_raylib": [
+          0.21,
+          0.8553,
+          -0.0017
+        ],
+        "rotacao_x_graus": 55.0
+      },
+      {
+        "id": "coringa_02_orochimaru",
+        "posicao_raylib": [
+          0.37,
+          0.8553,
+          -0.0017
+        ],
+        "rotacao_x_graus": 55.0
+      },
+      {
+        "id": "coringa_03_gaara",
+        "posicao_raylib": [
+          0.53,
+          0.8553,
+          -0.0017
+        ],
+        "rotacao_x_graus": 55.0
+      },
+      {
+        "id": "coringa_04_itachi",
+        "posicao_raylib": [
+          0.69,
+          0.8553,
+          -0.0017
+        ],
+        "rotacao_x_graus": 55.0
+      }
+    ]
+  },
+  "cameras": {
+    "mesa": {
+      "posicao": [
+        0.0,
+        1.48,
+        1.32
+      ],
+      "alvo": [
+        0.0,
+        0.8,
+        -0.05
+      ],
+      "fov": 45.0
+    },
+    "robo": {
+      "posicao": [
+        0.0,
+        1.32,
+        1.18
+      ],
+      "alvo": [
+        0.0,
+        1.12,
+        -0.9
+      ],
+      "fov": 42.0
+    }
+  }
+}
